@@ -63,7 +63,7 @@ docker run --rm cert-manager-key-vault-sync:latest
 A Terraform test environment is provided in the test/ folder. Follow these steps to deploy it.
 
 - Log into Azure: `az login`
-- Adjust the Terraform vars:
+- Adjust the Terraform vars in `./test/terraform/terraform.auto.tfvars`:
   - Set `docker_registry` to your registry name (e.g. `registry-1.docker.io`)
   - Set `docker_repository` to your repository (e.g. `yourname/cert-manager-key-vault-sync`)
 - Switch to the test directory using `cd ./test`

@@ -8,9 +8,8 @@ az identity create \
   --name "cert-manager-key-vault-sync"
 ```
 
-Use the Client ID for the Managed Identity in [values.yaml](./charts/cert-manager-key-vault-sync/values.yaml).
+Use the Client ID for the Managed Identity in [values.yaml](../charts/cert-manager-key-vault-sync/values.yaml).
 
-```yaml
 ```yaml
 azure:
   keyVaultName: "your-key-vault-here"

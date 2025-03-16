@@ -48,7 +48,7 @@ docker run --rm cert-manager-key-vault-sync:latest
 
 ## Publish the Docker image
 
-- Create a Docker Hub account at hub.docker.com
+- Create a Docker Hub account at [hub.docker.com](https://hub.docker.com) or similar alternative
 - Log in to Docker Hub:
   - Run `docker login`
 - Tag the image with your Docker Hub username: 

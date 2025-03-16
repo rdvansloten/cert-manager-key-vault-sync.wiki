@@ -1,7 +1,5 @@
 This project is a supporting app for cert-manager that syncs Kubernetes Secrets to Azure Key Vault as Certificates.
 
-## Available Documentation
-
 - [Authentication](./authentication.md) - Setup Workload Identity and Service Principal authentication.
 - [Design](./design.md) - How the sync process works.
 - [Testing](./testing.md) - Testing guidelines and expected behavior.

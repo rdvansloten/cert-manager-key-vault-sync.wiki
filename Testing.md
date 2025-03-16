@@ -79,9 +79,10 @@ Running the test will execute a number of steps:
 - Installs a dummy cert-manager certificate in a Kubernetes Secret
 - Helm installs `kube_prometheus_stack` to test if metrics truly arrive
 - Helm installs `cert-manager-key-vault-sync`
+- Sets up port forwarding to Prometheus
 - Checks if `certificate_sync_total` == 1 (must match the amount of dummy certificates)
-- Expects a JSON response back:
-  - ```json
+- Expects a JSON response back from Prometheus:
+```json
 {
   "status": "success",
   "data": {

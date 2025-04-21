@@ -1,4 +1,4 @@
-An overview of all configuration options available for the cert-manager-key-vault-sync Helm Chart.
+An overview of all configuration options available for the `cert-manager-key-vault-sync-chart` Helm Chart.
 
 | Option                                  | Description                                                                |
 | --------------------------------------- | -------------------------------------------------------------------------- |

@@ -9,7 +9,7 @@ An overview of all configuration options available for the cert-manager-key-vaul
 | `certificates.annotation`               | The Kubernetes Secret annotation for the certificate name.                 |
 | `certificates.useNamespaces`            | If `true`, appends the namespace to the certificate name.                  |
 | `certificates.checkInterval`            | Interval (in seconds) to check for new certificates.                       |
-| `certificates.filter                    | Filters certificate names to sync. Supports wildcards and defaults to '\*' |
+| `certificates.filter`                   | Filters certificate names to sync. Supports wildcards and defaults to '\*' |
 | `prometheus.enabled`                    | Enables Prometheus metrics collection.                                     |
 | `azure.keyVaultName`                    | The name of the Azure Key Vault (not the full URI).                        |
 | `azure.workloadIdentity.clientId`       | The Client ID of the Azure Managed Identity.                               |

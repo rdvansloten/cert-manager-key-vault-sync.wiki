@@ -42,7 +42,7 @@ Example:
 
 ```yaml
 image:
-  repository: "your-dockerhub-username/cert-manager-key-vault-sync"
+  repository: "your-container-registry/cert-manager-key-vault-sync"
   tag: "latest"
 
 certificates:

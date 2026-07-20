@@ -36,6 +36,30 @@ An overview of all configuration options available for the `cert-manager-key-vau
 
 ---
 
+
+## Modifying Configuration
+
+To modify these settings, create a `values.yaml` file and override the defaults.
+
+Example:
+
+```yaml
+image:
+  repository: "your-container-registry/cert-manager-key-vault-sync"
+  tag: "latest"
+
+certificates:
+  checkInterval: 300
+  useNamespaces: "true"
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 256Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
+
 ## Certificate Name Filtering
 
 `certificates.filter` controls which certificates are synced to Key Vault, matched
@@ -82,25 +106,3 @@ certificates:
 
 ---
 
-## Modifying Configuration
-
-To modify these settings, create a `values.yaml` file and override the defaults.
-
-Example:
-
-```yaml
-image:
-  repository: "your-container-registry/cert-manager-key-vault-sync"
-  tag: "latest"
-
-certificates:
-  checkInterval: 300
-  useNamespaces: "true"
-
-resources:
-  requests:
-    cpu: 100m
-    memory: 256Mi
-  limits:
-    cpu: 500m
-    memory: 512Mi

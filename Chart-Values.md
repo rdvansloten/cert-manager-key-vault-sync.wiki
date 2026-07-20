@@ -36,7 +36,6 @@ An overview of all configuration options available for the `cert-manager-key-vau
 
 ---
 
-
 ## Modifying Configuration
 
 To modify these settings, create a `values.yaml` file and override the defaults.
@@ -59,6 +58,7 @@ resources:
   limits:
     cpu: 500m
     memory: 512Mi
+```
 
 ## Certificate Name Filtering
 
@@ -104,5 +104,4 @@ certificates:
 >   until it is corrected (rather than silently syncing everything). Check the pod logs after
 >   changing this value.
 
----
 
